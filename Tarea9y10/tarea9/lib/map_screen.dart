@@ -21,7 +21,7 @@ class MapScreen extends StatefulWidget {
 }
 
 class _MapScreenState extends State<MapScreen>{
-  String _locationInfo = 'Buscando Ubicacion...'; //Landy Evangelista 2022-0781
+  String _locationInfo = 'Buscando Ubicacion...';
 
   @override
   void initState(){
